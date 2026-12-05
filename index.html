@@ -1,0 +1,307 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+        <link rel="stylesheet" href="style.css">
+        <title>Document</title>
+    </head>
+    <body>
+        <div class="main-container">
+            <header id="header" class="hero-sec-cont w-full h-dvh p-4 flex flex-col mb-16">
+                <div class="navbar flex justify-between items-center h-[8%] w-full px-2 py-[2px] lg:h-[3%] lg:py-2">
+                    <div id="logoCont">
+                        <img src="assets/logo.png" alt="Travo logo" class="h-[100%]">
+                    </div>
+                    <img id="menuIcon" onclick="toggleMenu()" src="assets/menu.png" alt="Menu icon" class="h-[50%] lg:hidden">
+                    <div id="menu" class="menu-cont bg-[#FFF0E8] w-[80%] h-dvh absolute top-0 -left-[80%] shadow-lg transition-all duration-420 ease-in-out lg:relative lg:flex lg:left-0 lg:w-auto lg:h-auto lg:bg-white">
+                        <ul class="links flex flex-col p-4 pt-8 text-sm lg:flex-row lg:gap-2 lg:text-base">
+                            <a href="#"><li class="list bg-[#F8D7C7] flex justify-between items-center p-3 mb-3 rounded-lg lg:bg-white"><i class="fa-solid fa-house !text-xl text-[#FF8121] lg:!hidden"></i><span>Home</span></li></a>
+                            <a href="#"><li class="list bg-[#F8D7C7] flex justify-between items-center p-3 mb-3 rounded-lg lg:bg-white"><i class="fa-solid fa-plane-departure !text-xl text-[#FF8121] lg:!hidden"></i><span>Trips</span></li></a>
+                            <a href="#"><li class="list bg-[#F8D7C7] flex justify-between items-center p-3 mb-3 rounded-lg lg:bg-white"><i class="fa-solid fa-phone !text-xl text-[#FF8121] lg:!hidden"></i><span>Contact</span></li></a>
+                            <a href="#"><li class="list bg-[#F8D7C7] flex justify-between items-center p-3 mb-3 rounded-lg lg:bg-white"><i class="fa-solid fa-align-left !text-xl text-[#FF8121] lg:!hidden"></i><span>About</span></li></a>
+                            <a href="#"><li class="list bg-[#F8D7C7] flex justify-between items-center p-3 mb-3 rounded-lg lg:bg-white"><i class="fa-solid fa-calendar-check !text-xl text-[#FF8121] lg:!hidden"></i><span>Plans</span></li></a>
+                        </ul>
+                    </div>
+                </div>
+                <div class="hero-cont flex-1 pt-3">
+                    <div id="heroImg" class="hero-bg bg-[url('assets/hero-sm.jpg')] h-full bg-cover bg-center rounded-3xl overflow-hidden lg:bg-[url('assets/hero.jpg')] lg:h-full lg:w-full">
+                        <div class="hero-in h-full bg-linear-to-r from-black to-gray-900/0 flex flex-col justify-center p-4">
+                            <h1 class="text-white text-xl font-bold lg:text-3xl">Explore the <span class="text-theme">modern</span> way of travelling</h1>
+                            <p class="text-white my-8 text-xs max-w-130 lg:text-base">
+                                Travel with ease and reassuring service 
+                                in Travo. From world class transport
+                                to huge travel area coverage, All in 
+                                one place. Get to know other people 
+                                and taste different cultures from 
+                                around the world with Travo.
+                            </p>
+                            <button class="hero-btn bg-theme h-12 w-32 text-xs text-white rounded-xl lg:text-sm">Explore now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <section class="destinations flex flex-col items-center mb-20">
+                <h2 class="heading-2 font-bold text-2xl lg:mb-8 lg:text-3xl">Top Destinations</h2>
+                <div class="flex flex-col w-full px-12 lg:flex-row lg:gap-8">
+                    <div class="dest-tab w-full my-6 aspect-1/1 bg-[url('assets/london.jpg')] bg-cover rounded-xl shadow-md overflow-hidden lg:w-auto lg:basis-[33%] lg:m-0">
+                        <div class="bg-linear-to-t from-black/75 to-gray-900/0 h-full p-4 flex flex-col justify-end">
+                            
+                            <h3 class="text-white font-bold text-xl mb-2 lg:text-2xl">London</h3>
+                            <p class="text-white text-xs font-light flex items-center lg:text-base">64k visits <i class="fa-solid fa-circle text-[6px] mx-2"></i> 4090 reviews</p>
+                        </div>
+                    </div>
+                    <div class="dest-tab w-full my-6 aspect-1/1 bg-[url('assets/paris.jpg')] bg-cover rounded-xl shadow-md overflow-hidden lg:w-auto lg:basis-[33%] lg:m-0">
+                        <div class="bg-linear-to-t from-black/75 to-gray-900/0 h-full p-4 flex flex-col justify-end">
+                            
+                            <h3 class="text-white font-bold text-xl mb-2 lg:text-2xl">Paris</h3>
+                            <p class="text-white text-xs font-light flex items-center lg:text-base">59k visits <i class="fa-solid fa-circle text-[6px] mx-2"></i> 5342 reviews</p>
+                        </div>
+                    </div>
+                    <div class="dest-tab w-full mt-6 aspect-1/1 bg-[url('assets/las-vegas.jpg')] bg-cover rounded-xl shadow-md overflow-hidden lg:w-auto lg:basis-[33%] lg:m-0">
+                        <div class="bg-linear-to-t from-black/75 to-gray-900/0 h-full p-4 flex flex-col justify-end">
+                            
+                            <h3 class="text-white font-bold text-xl mb-2 lg:text-2xl">Las Vegas</h3>
+                            <p class="text-white text-xs font-light flex items-center lg:text-base">44k visits <i class="fa-solid fa-circle text-[6px] mx-2"></i> 4345 reviews</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="info-sec-1 flex flex-col px-6 mb-20 lg:flex-row lg:px-12 lg:items-center lg:gap-8">
+                <div class="w-[100%] mb-6 lg:basis-[50%] lg:w-auto lg:m-0">
+                    <img src="assets/section1.jpg" alt="" class="w-[100%] rounded-2xl shadow-[0_0_8px_rgba(0,0,0,0.3)]">
+                </div>
+                <div class="lg:basis-[50%]">
+                    <h2 class="text-xl font-bold mb-6 lg:text-2xl lg:mb-8">Get to know other people and join the <span class="text-theme">fun</span></h2>
+                    <p class="text-xs font-light mb-6 lg:text-base lg:max-w-140 lg:mb-8">
+                        With Travo, all that is between you staying
+                        home and you traveling abroad is your 
+                        desicion. With the huge service of
+                        Travo, you can travel through entirety
+                        of North America, Europe and some parts
+                        of Asia and Africa. So what are you
+                        waiting for? Come out and join the fun!
+                    </p>
+                    <button class="h-12 w-32 rounded-lg text-white text-xs bg-theme lg:text-sm">Explore now &rarr;</button>
+                </div>
+            </section>
+            <section class="info-sec-2 flex flex-col px-6 mb-20 lg:flex-row-reverse lg:gap-8 lg:items-center lg:px-12">
+                <div class="w-[100%] mb-6 lg:w-auto lg:basis-[50%]">
+                    <img src="assets/section2.jpg" alt="" class="w-[100%] rounded-2xl shadow-[0_0_8px_rgba(0,0,0,0.3)]">
+                </div>
+                <div class="lg:basis-[50%]">
+                <h2 class="text-xl font-bold mb-6 lg:text-2xl lg:mb-8">Rest easy as all of your needs get handled by our <span class="text-theme">Experts</span></h2>
+                    <p class="text-xs font-light mb-6 lg:max-w-140 lg:text-base lg:mb-8">
+                        Travo has been handeling abroad trips for
+                        almost 5 years. Along the way, we have been
+                        gathering and training Experts so you could
+                        get the perfect experience of abroad trips
+                        without ever sweating about anything. We
+                        will give you the best abroad trip you
+                        have ever experienced with our experts
+                        at minimal cost.
+                    </p>
+                    <p class="text-xs font-light lg:max-w-140 lg:text-base">
+                        From flight booking to hotel booking,
+                        evrything will be handeled Flawlessly.
+                        So get ready to experience a Flawless
+                        Journey with us, with Travo.
+                    </p>
+                </div>
+            </section>
+            <section class="info-sec-3 flex flex-col px-6 mb-20 lg:flex-row lg:gap-8 lg:items-center lg:px-12">
+                <div class="w-[100%] mb-6 lg:basis-[50%]">
+                    <img src="assets/section3.jpg" alt="" class="w-[100%] rounded-2xl shadow-[0_0_8px_rgba(0,0,0,0.3)]">
+                </div>
+                <div class="lg:basis-[50%]">
+                    <h2 class="text-xl font-bold mb-6 lg:text-2xl">Get Exclusive Benefits of Travo</h2>
+                    <div class="bg-gray-200 flex items-center rounded-xl p-4 mb-4 lg:mb-6">
+                        <i class="fa-solid fa-percent text-4xl font-bold text-theme mr-6 ml-2"></i>
+                        <p class="text-xs font-light lg:text-base">
+                            Get discounts and cashback that are waiting
+                            just for you. Book your trip today and save
+                            on costs!
+                        </p>
+                    </div>
+                    <div class="bg-gray-200 flex items-center rounded-xl p-4 mb-4 lg:mb-6">
+                        <i class="fa-solid fa-dollar-sign text-4xl font-bold text-theme mr-6 ml-2"></i>
+                        <p class="text-xs font-light lg:text-base">
+                            Always get the best price for any trip 
+                            around the world. Travo always gives 
+                            you the best bang for your buck.
+                        </p>
+                    </div>
+                    <div class="bg-gray-200 flex items-center rounded-xl p-4 mb-4 lg:mb-6">
+                        <i class="fa-solid fa-boxes-stacked text-4xl font-bold text-theme mr-6 ml-2"></i>
+                        <p class="text-xs font-light lg:text-base">
+                            Get rewards and gifts everytime you book 
+                            a trip, giving you somthing other than the
+                            trip to enjoy.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="quote flex flex-col items-center mb-20 lg:flex-row lg:px-24 lg:items-center lg:gap-8">
+                <div class="bg-gray-200 w-[70%] p-6 rounded-xl mb-6 lg:m-0 lg:p-10">
+                    <img src="assets/quote.png" alt="quote picture" class="w-12 aspect-1/1 lg:w-18">
+                    <p class="text-xs font-light my-6 lg:text-base lg:my-12">
+                        "Travel has always been about exploration
+                        and discovery, but it also comes with 
+                        challenges. At Travo, we strive to make 
+                        every journey seamless and unforgettable.
+                        Our mission is to transform how you
+                        experience the world, making travel 
+                        simpler, safer, and more enriching for 
+                        every adventurer out there."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="assets/ceo.jpg" alt="" class="w-12 aspect-1/1 rounded-full shadow-sm mr-3 lg:mr-4 lg:w-18">
+                        <div class="flex flex-col">
+                            <p class="text-sm font-bold lg:text-base">John Adams</p>
+                            <p class="text-xs font-light lg:text-sm">Founder of Travo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-200 w-[70%] p-6 rounded-xl mb-6 lg:m-0 lg:p-10">
+                    <img src="assets/quote.png" alt="quote picture" class="w-12 aspect-1/1 lg:w-18">
+                    <p class="text-xs font-light my-6 lg:text-base lg:my-12">
+                        "Travo was born from a passion for travel
+                        and a desire to make it accessible to 
+                        everyone. We believe in creating journeys
+                        that are as exciting as they are effortless.
+                        With our dedicated team and comprehensive
+                        services, we ensure that your travel dreams
+                        become a reality without the usual hassles."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="assets/co-ceo.jpg" alt="" class="w-12 aspect-1/1 rounded-full shadow-sm mr-3 lg:w-18 lg:mr-4">
+                        <div class="flex flex-col">
+                            <p class="text-sm font-bold lg:text-base">Sarah Johnson</p>
+                            <p class="text-xs font-light lg:text-sm">Co-Founder of Travo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-200 w-[70%] p-6 rounded-xl lg:m-0 lg:p-10">
+                    <img src="assets/quote.png" alt="quote picture" class="w-12 aspect-1/1 lg:w-18">
+                    <p class="text-xs font-light my-6 lg:text-base lg:my-12">
+                        "Traveling with Travo was awesome. From
+                        booking flights to finding the best 
+                        accommodations, everything was handled
+                        perfectly. The expert guidance and some
+                        personal touches made my trip unforgettable.
+                        I’ve never felt so relaxed and excited about
+                        traveling. Travo truly makes exploring the 
+                        world an experience."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="assets/user.jpg" alt="" class="w-12 aspect-1/1 rounded-full shadow-sm mr-3 lg:w-18 lg:mr-4">
+                        <div class="flex flex-col">
+                            <p class="text-sm font-bold lg:text-base">Sean Parker</p>
+                            <p class="text-xs font-light lg:text-sm">One of the users</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="stats flex flex-col items-center mb-16 lg:flex-row lg:px-24 lg:justify-around">
+                <div class="mb-8 lg:m-0">
+                    <p class="text-sm flex items-center lg:text-lg"><span class="text-3xl font-bold text-theme mr-2 lg:text-5xl lg:mr-4">500k+</span>Trips Around the World</p>
+                </div>
+                <div class="mb-8 lg:m-0">
+                    <p class="text-sm flex items-center lg:text-lg"><span class="text-3xl font-bold text-theme mr-2 lg:text-5xl lg:mr-4">6000+</span>Current Active Users</p>
+                </div>
+                <div class="">
+                    <p class="text-sm flex items-center lg:text-lg"><span class="text-3xl font-bold text-theme mr-2 lg:text-5xl lg:mr-4">25k+</span>5 Star Rated Reviews</p>
+                </div>
+            </section>
+            <section class="cta px-6 mb-20 lg:px-12">
+                <div class="bg-gray-200 flex flex-col p-8 rounded-xl">
+                    <h1 class="text-3xl font-bold lg:text-4xl">Try our service now!</h1>
+                    <p class="text-xs font-light my-8 lg:text-base">
+                        Our service will give you the best 
+                        Experience of trip ever. Travo intends
+                        to make trips relaxing , safe and enjoyable.
+                        So behold exploring the world like never
+                        before with Travo. We will be waiting for you.
+                    </p>
+                    <div class="flex flex-col lg:flex-row lg:gap-6">
+                        <button class="bg-theme w-36 h-12 rounded-xl text-white text-xs mb-2 lg:mb-0 lg:text-sm">Book a trip &rarr;</button>
+                        <button class="bg-gray-200 w-36 h-12 rounded-xl text-theme text-xs border-theme lg:text-sm">Choose plans &rarr;</button>
+                    </div>
+                </div>
+            </section>
+            <footer class="footer bg-black flex flex-col items-center">
+                <div class="flex flex-col items-center py-6 px-12 lg:flex-row lg:gap-8 lg:py-12">
+                    <div class="flex flex-col items-center mb-10 lg:basis-[40%] lg:m-0">
+                        <div class="h-14 mb-3">
+                            <img src="assets/logo.png" alt="" class="h-full">
+                        </div>
+                        <p class="text-xs text-white text-center lg:text-base">
+                            Travo dreams to provide its customers 
+                            first-class experience on the trips going
+                            all over the world. So people could enjoy
+                            travel at its fullest.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-center mb-10 lg:basis-[40%] lg:m-0">
+                        <h1 class="text-md font-bold text-white mb-3">Download our mobile app</h1>
+                        <p class="text-xs text-white/75 font-light text-center mb-3 lg:text-base lg:max-w-110">
+                            Download Travo's official mobile app. Now
+                            it's Available on Android and IOS.
+                        </p>
+                        <div class="flex gap-2">
+                            <div class="flex items-center w-34 h-12 border-solid border-[1.5px] border-white rounded-md p-2">
+                                <img src="assets/playstore.png" alt="" class="h-full mr-2 p-[2px]">
+                                <p class="text-white font-light text-[6px]">Get it on <br><span class="font-medium text-base">Playstore</span></p>
+                            </div>
+                            <div class="flex items-center w-34 h-12 border-solid border-[1.5px] border-white rounded-md p-2">
+                                <img src="assets/appstore.png" alt="" class="h-full mr-2">
+                                <p class="text-white font-light text-[6px]">Download it from <br><span class="font-medium text-base">Appstore</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between w-full lg:basis-[20%] lg:w-auto">
+                        <div class="text-center">
+                            <h3 class="text-white font-bold mb-3">Useful Links</h3>
+                            <ul class="text-white/75 font-light text-sm">
+                                <li class="mb-2"><a href="#">Contact</a></li>
+                                <li class="mb-2"><a href="#">About</a></li>
+                                <li class="mb-2"><a href="#">Trips</a></li>
+                                <li class="mb-2"><a href="#">Blog Post</a></li>
+                            </ul>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-white font-bold mb-3">Follow us on</h3>
+                            <ul class="text-white/75 font-light text-sm">
+                                <li class="mb-2"><a href="#">Facebook</a></li>
+                                <li class="mb-2"><a href="#">Youtube</a></li>
+                                <li class="mb-2"><a href="#">Twitter</a></li>
+                                <li class="mb-2"><a href="#">Instagram</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-6 lg:px-12">
+                    <div class="h-[2px] bg-white/50 w-full rounded-full"></div>
+                </div>
+                <div class="flex flex-col p-4 lg:w-full lg:flex-row lg:px-12 lg:justify-between">
+                    <p class="text-xs text-white/75 font-light text-center mb-2 lg:text-base lg:text-start lg:mb-0">
+                        Copyright 2024 &copy; WEBolutionCo - All rights reserved
+                    </p>
+                    <p class="text-base text-white/75 font-light text-center lg:text-lg lg:text-start">
+                        <i class="fa-brands fa-facebook mx-1"></i>
+                        <i class="fa-brands fa-instagram mx-1"></i>
+                        <i class="fa-brands fa-twitter mx-1"></i>
+                        <i class="fa-brands fa-youtube mx-1"></i>
+                        <i class="fa-brands fa-github mx-1"></i>
+                    </p>
+                </div>
+            </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

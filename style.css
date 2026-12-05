@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.text-theme {
+    background: linear-gradient(to right, #FFA14C, #FF5900);
+    color: transparent;
+    background-clip: text;
+}
+
+.bg-theme {
+    background: linear-gradient(to right, #FFA14C, #FF5900);
+}
+
+.shadow-sm {
+    box-shadow: 0 0 4px #00000033;
+}
+
+.shadow-md {
+    box-shadow: 0 0 8px  #00000033;
+}
+
+.shadow-lg {
+    box-shadow: 0 0 12px  #00000033;
+}
+
+.border-theme {
+    border: solid 2px #FF8121;
+}
+
+
+@media (min-width: 1024px) {
+    .menu-cont {
+        box-shadow: none;
+    }
+}
